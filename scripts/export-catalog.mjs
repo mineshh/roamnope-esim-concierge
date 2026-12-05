@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-import { writeFile } from 'node:fs/promises';
+import { rename, rm, writeFile } from 'node:fs/promises';
+import { randomUUID } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import { checkedSnapshot, DESTINATIONS } from '../docs/engine.mjs';
 
@@ -57,7 +58,13 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   try {
     const snapshot = await snapshotFromStorefront();
     const out = new URL('../docs/catalog.json', import.meta.url);
-    await writeFile(out, `${JSON.stringify(snapshot, null, 2)}\n`);
+    const temporary = new URL(`./catalog.${randomUUID()}.tmp`, out);
+    try {
+      await writeFile(temporary, `${JSON.stringify(snapshot, null, 2)}\n`, { flag: 'wx' });
+      await rename(temporary, out);
+    } finally {
+      await rm(temporary, { force: true });
+    }
     console.log(`Exported ${snapshot.plans.length} GBP offers from ${FAMILIES.length} public pages (${snapshot.retrievedAt}).`);
   } catch (error) {
     console.error(error.message);

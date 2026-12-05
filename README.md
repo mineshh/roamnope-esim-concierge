@@ -49,7 +49,7 @@ npm run grok -- "Two weeks in Japan and South Korea, at least 5 GB total."
 
 This makes one live [Responses API request](https://docs.grok.com/developers/model-capabilities/text/structured-outputs) with `grok-4.7` and may use API quota. It sends the itinerary, not the catalog, and opts out of storing the response for later retrieval (`store: false`). Use a synthetic itinerary, not a booking reference or personal information. The demo never needs a key in the browser.
 
-The adapter returns destinations, total days and minimum data, or a clarification. A valid schema is not proof the model understood every stop: the CLI only ranks after you confirm the extracted trip. Grok never supplies a price, coverage, link, or offer ID. The recorded fixture tests check the request shape, malformed responses, refusals, and rate-limit behavior; they do not measure accuracy or latency.
+The adapter returns destinations, total days and minimum data, or a clarification. A valid schema is not proof the model understood every stop: the CLI only ranks after you confirm the extracted trip. Grok never supplies a price, coverage, link, or offer ID. The synthetic fixture tests check the request shape, malformed responses, refusals, and rate-limit behavior; they do not measure accuracy or latency.
 
 For a first live evaluation, compare the extraction to these expectations before confirming anything:
 

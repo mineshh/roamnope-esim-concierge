@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { findPlans } from '../docs/engine.mjs';
+import { findPlans, gbToMb } from '../docs/engine.mjs';
 
 function offer(handle, id, countries, price, amount, unit, days) {
   return {
@@ -53,4 +53,17 @@ test('accepts 500MB at the exact threshold without changing the published value'
 test('rejects duplicate destinations and unsupported country codes', () => {
   assert.throws(() => findPlans(snapshot, { countries: ['JP', 'JP'], days: 7, minMb: 500 }), /supported destination/);
   assert.throws(() => findPlans(snapshot, { countries: ['PE'], days: 7, minMb: 500 }), /supported destination/);
+});
+
+test('breaks a complete ranking tie by source URL, regardless of snapshot order', () => {
+  const a = offer('jp', 10, ['JP'], '3.00', '1', 'GB', 7);
+  const b = offer('jp', 20, ['JP'], '3.00', '1', 'GB', 7);
+  assert.deepEqual(findPlans({ plans: [b, a] }, { countries: ['JP'], days: 7, minMb: 1000 }), [a, b]);
+});
+
+test('converts browser numeric allowances without rounding fractional MB', () => {
+  assert.equal(gbToMb(.5), 500);
+  assert.equal(gbToMb(1e1), 10_000);
+  assert.equal(gbToMb(0.001), 1);
+  assert.ok(Number.isNaN(gbToMb(0.0015)));
 });

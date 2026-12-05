@@ -42,8 +42,8 @@ export function checkedTrip(trip) {
 }
 
 export function gbToMb(value) {
-  if (typeof value !== 'string' || !amountShape.test(value)) return NaN;
-  return scaledInteger(value, 3);
+  const decimal = Number.isFinite(value) ? String(value) : '';
+  return amountShape.test(decimal) ? scaledInteger(decimal, 3) : NaN;
 }
 
 function validOffer(plan) {

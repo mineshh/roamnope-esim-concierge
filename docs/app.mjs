@@ -44,7 +44,7 @@ function readTrip() {
   return checkedTrip({
     countries: countryInputs.filter((input) => input.checked).map((input) => input.value),
     days: $('days').valueAsNumber,
-    minMb: gbToMb($('data').value),
+    minMb: gbToMb($('data').valueAsNumber),
   });
 }
 
