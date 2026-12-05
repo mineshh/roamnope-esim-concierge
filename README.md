@@ -7,13 +7,13 @@ I run [RoamNope](https://esim.roamnope.travel/), a travel eSIM store. A cheap eS
 ## Try it in 30 seconds
 
 1. Choose **Japan + Korea**. For 10 days and 5 GB, the demo finds one plan covering both countries and links to the exact variant on RoamNope.
-2. Try **Japan + Thailand**. If no single plan in the sample covers the trip, the demo says so instead of recommending a plan for just one stop.
+2. Try **Japan + Thailand**. The current sample has no single plan for that trip, so the demo reports no match rather than recommending a plan for just one stop.
 
 The starting example is Japan for 14 days with 20 GB minimum; it finds a 20 GB plan valid for 30 days. The browser uses a dated sample of published offers. It doesn't call an AI model, take payment, or send your trip selections anywhere.
 
 ## What I'd test with Grok
 
-An itinerary can mention several stops and use phrases like "two weeks" or "2 GB per day." The local Grok adapter asks for structured trip requirements, then asks you to confirm the interpretation. The matcher, not the model, checks coverage and selects an offer from the catalogue.
+An itinerary can mention several stops and use phrases like "two weeks" or "2 GB per day." The local CLI asks Grok for structured trip requirements and shows them for you to confirm. The matcher, not the model, checks coverage and selects an offer from the catalogue.
 
 A response can pass the JSON schema and still leave out a country. My first [live evaluation](GROK-EVALUATION.md) would track those errors separately from formatting failures and check when Grok asks for clarification. I'd share the synthetic prompts, expected output, and actual output for any miss that could change the plan.
 
