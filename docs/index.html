@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try an eSIM shortlist that checks every stop, trip length and total data against published RoamNope plans.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <title>eSIM Concierge · RoamNope builder demo</title>
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="brand" href="https://esim.roamnope.travel/"><img src="./mark.svg" alt="" width="30" height="30"> RoamNope</a>
+    <a class="source" href="https://github.com/mineshh/roamnope-esim-concierge">Source &amp; tests ↗</a>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow"><span class="dot"></span> Builder demo / fixed data</p>
+      <h1 id="page-title">One trip.<br>One eSIM<span class="accent">.</span></h1>
+      <p class="intro">See which eSIM covers every stop, lasts the whole trip and gives you enough data. Try it with a sample of RoamNope’s published plans.</p>
+    </section>
+    <section class="workspace" aria-label="Trip plan finder">
+      <form class="card form-card" id="trip-form">
+        <p class="step">01 / Set your trip</p>
+        <h2>Where are you going?</h2>
+        <fieldset>
+          <legend>Select all destinations</legend>
+          <div class="choices" id="countries"></div>
+        </fieldset>
+        <div class="inputs">
+          <label for="days">Trip length <span class="input-field"><input id="days" type="number" required min="1" max="365" step="1" inputmode="numeric"><span>days</span></span></label>
+          <label for="data">Minimum data <span class="input-field"><input id="data" type="number" required min="0.001" max="100" step="0.001" inputmode="decimal"><span>GB</span></span></label>
+        </div>
+        <p class="hint">Data is for the whole trip, not per day.</p>
+        <button class="button primary" id="find" type="submit" disabled>Find a plan <span aria-hidden="true">→</span></button>
+        <p class="form-error" id="form-error" role="alert" hidden></p>
+        <div class="examples" aria-label="Example trips">
+          <span>Try an example</span>
+          <div class="example-buttons" id="examples"></div>
+        </div>
+        <noscript><p>Enable JavaScript to compare plans, or use the source above to run locally.</p></noscript>
+      </form>
+      <section class="card result-card" aria-labelledby="results-title" id="result-panel">
+        <p class="step">02 / Check the offer</p>
+        <h2 id="results-title">Your match</h2>
+        <div id="result" aria-live="polite" aria-atomic="true"><p>Loading the published plan sample…</p></div>
+      </section>
+    </section>
+    <footer class="footnotes" aria-label="Demo details">
+      <p><strong>Browser demo only.</strong> No AI call, sign-in or payment. Trip inputs stay in this browser. The <a href="https://github.com/mineshh/roamnope-esim-concierge#optional-grok-trip-extraction">optional local Grok adapter</a> can extract trip details from text; the plan matching works the same way.</p>
+      <p>Sample updated <time id="snapshot-date">—</time>. GBP prices and availability may change; check the live offer before buying.</p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "roamnope-esim-concierge",
+  "version": "0.1.0",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test",
+    "grok": "node scripts/grok-trip.mjs",
+    "catalog": "node scripts/export-catalog.mjs"
+  }
+}
