@@ -1,18 +1,23 @@
 # RoamNope eSIM Concierge
 
-**[Try the browser demo](https://mineshh.github.io/roamnope-esim-concierge/)** · [How it works](DESIGN.md) · [Tests](test/)
+[Try the browser demo](https://mineshh.github.io/roamnope-esim-concierge/) · [How it works](DESIGN.md) · [Tests](test/)
 
-A cheap eSIM is no use if it expires halfway through the trip or leaves you offline at the second stop. The concierge compares published RoamNope offers against **every destination**, the full trip length, and the minimum total data you need.
+I run [RoamNope](https://esim.roamnope.travel/), a travel eSIM store. A cheap eSIM is no use if it expires halfway through the trip or leaves you offline at the second stop. I built this demo to see whether one plan covers every stop, lasts the whole trip, and provides enough data.
 
-The browser demo uses a date-stamped sample of retail offers. It does not call an AI model, take payment, or send your trip details anywhere. An optional local Grok adapter translates an itinerary into reviewable trip requirements. Its HTTP contract is fixture-tested; it has **not** been verified against a live Grok account.
+## Try it in 30 seconds
 
-## Try three itineraries
+1. Choose **Japan + Korea**. For 10 days and 5 GB, the demo finds one plan covering both countries and links to the exact variant on RoamNope.
+2. Try **Japan + Thailand**. The current sample has no single plan for that trip, so the demo reports no match rather than recommending a plan for just one stop.
 
-| Trip | What the current sample does |
-| --- | --- |
-| Japan · 14 days · 20 GB | Finds a 20 GB / 30-day Japan offer. |
-| Japan + South Korea · 10 days · 5 GB | Finds one offer covering both countries, not a cheaper single-country plan. |
-| Japan + Thailand · 14 days · 20 GB | Reports no single match in the sample. It does not imply the live shop has no options. |
+The starting example is Japan for 14 days with 20 GB minimum; it finds a 20 GB plan valid for 30 days. The browser uses a dated sample of published offers. It doesn't call an AI model, take payment, or send your trip selections anywhere.
+
+## What I'd test with Grok
+
+An itinerary can mention several stops and use phrases like "two weeks" or "2 GB per day." The local CLI asks Grok for structured trip requirements and shows them for you to confirm. The matcher, not the model, checks coverage and selects an offer from the catalogue.
+
+A response can pass the JSON schema and still leave out a country. My first [live evaluation](GROK-EVALUATION.md) would track those errors separately from formatting failures and check when Grok asks for clarification. I'd share the synthetic prompts, expected output, and actual output for any miss that could change the plan.
+
+The adapter is implemented and tested with synthetic HTTP responses; it hasn't been verified against the live Grok API.
 
 ## Run locally
 
@@ -51,8 +56,4 @@ This makes one live [Responses API request](https://docs.grok.com/developers/mod
 
 The adapter returns destinations, total days and minimum data, or a clarification. A valid schema is not proof the model understood every stop: the CLI only ranks after you confirm the extracted trip. Grok never supplies a price, coverage, link, or offer ID. The synthetic fixture tests check the request shape, malformed responses, refusals, and rate-limit behavior; they do not measure accuracy or latency.
 
-For a first live evaluation, compare the extraction to these expectations before confirming anything:
-
-- “Two weeks across Japan and South Korea, 5 GB total” → both countries, 14 days, 5,000 MB.
-- “Japan and Peru for two weeks, 5 GB total” → unsupported destination. Do not drop Peru.
-- “Thailand for seven days, 2 GB per day” → out of scope. Do not reinterpret daily data as a trip total.
+See the [first live evaluation runbook](GROK-EVALUATION.md) for the synthetic prompts, expected results, and what to record.
