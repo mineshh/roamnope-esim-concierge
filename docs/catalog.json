@@ -1,0 +1,731 @@
+{
+  "version": 1,
+  "currency": "GBP",
+  "retrievedAt": "2026-12-05T23:11:30.877Z",
+  "plans": [
+    {
+      "name": "Japan 100MB 7Days",
+      "countries": [
+        "JP"
+      ],
+      "amount": "100",
+      "unit": "MB",
+      "days": 7,
+      "price": "1.02",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/jp_package?variant=64205405618525"
+    },
+    {
+      "name": "Japan 500MB 7Days",
+      "countries": [
+        "JP"
+      ],
+      "amount": "500",
+      "unit": "MB",
+      "days": 7,
+      "price": "1.2",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/jp_package?variant=64205405651293"
+    },
+    {
+      "name": "Japan 1GB 7Days",
+      "countries": [
+        "JP"
+      ],
+      "amount": "1",
+      "unit": "GB",
+      "days": 7,
+      "price": "1.74",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/jp_package?variant=64205405684061"
+    },
+    {
+      "name": "Japan 3GB 30Days",
+      "countries": [
+        "JP"
+      ],
+      "amount": "3",
+      "unit": "GB",
+      "days": 30,
+      "price": "3.72",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/jp_package?variant=64205405716829"
+    },
+    {
+      "name": "Japan 3GB 15Days",
+      "countries": [
+        "JP"
+      ],
+      "amount": "3",
+      "unit": "GB",
+      "days": 15,
+      "price": "3.54",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/jp_package?variant=64205405749597"
+    },
+    {
+      "name": "Japan 5GB 30Days",
+      "countries": [
+        "JP"
+      ],
+      "amount": "5",
+      "unit": "GB",
+      "days": 30,
+      "price": "5.34",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/jp_package?variant=64205405782365"
+    },
+    {
+      "name": "Japan 10GB 30Days",
+      "countries": [
+        "JP"
+      ],
+      "amount": "10",
+      "unit": "GB",
+      "days": 30,
+      "price": "8.94",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/jp_package?variant=64205405815133"
+    },
+    {
+      "name": "Japan 20GB 30Days",
+      "countries": [
+        "JP"
+      ],
+      "amount": "20",
+      "unit": "GB",
+      "days": 30,
+      "price": "15.24",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/jp_package?variant=64205405847901"
+    },
+    {
+      "name": "Japan 50GB 30Days",
+      "countries": [
+        "JP"
+      ],
+      "amount": "50",
+      "unit": "GB",
+      "days": 30,
+      "price": "31.08",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/jp_package?variant=64205405880669"
+    },
+    {
+      "name": "Japan 50GB 180Days",
+      "countries": [
+        "JP"
+      ],
+      "amount": "50",
+      "unit": "GB",
+      "days": 180,
+      "price": "50.88",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/jp_package?variant=64205405913437"
+    },
+    {
+      "name": "South Korea 100MB 7Days",
+      "countries": [
+        "KR"
+      ],
+      "amount": "100",
+      "unit": "MB",
+      "days": 7,
+      "price": "1.02",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/kr_package?variant=64205409288541"
+    },
+    {
+      "name": "South Korea 500MB 7Days",
+      "countries": [
+        "KR"
+      ],
+      "amount": "500",
+      "unit": "MB",
+      "days": 7,
+      "price": "1.2",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/kr_package?variant=64205409321309"
+    },
+    {
+      "name": "South Korea 1GB 7Days",
+      "countries": [
+        "KR"
+      ],
+      "amount": "1",
+      "unit": "GB",
+      "days": 7,
+      "price": "1.74",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/kr_package?variant=64205409354077"
+    },
+    {
+      "name": "South Korea 3GB 30Days",
+      "countries": [
+        "KR"
+      ],
+      "amount": "3",
+      "unit": "GB",
+      "days": 30,
+      "price": "3.72",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/kr_package?variant=64205409386845"
+    },
+    {
+      "name": "South Korea 3GB 15Days",
+      "countries": [
+        "KR"
+      ],
+      "amount": "3",
+      "unit": "GB",
+      "days": 15,
+      "price": "3.54",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/kr_package?variant=64205409419613"
+    },
+    {
+      "name": "South Korea 5GB 30Days",
+      "countries": [
+        "KR"
+      ],
+      "amount": "5",
+      "unit": "GB",
+      "days": 30,
+      "price": "5.34",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/kr_package?variant=64205409452381"
+    },
+    {
+      "name": "South Korea 10GB 30Days",
+      "countries": [
+        "KR"
+      ],
+      "amount": "10",
+      "unit": "GB",
+      "days": 30,
+      "price": "8.94",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/kr_package?variant=64205409485149"
+    },
+    {
+      "name": "South Korea 20GB 30Days",
+      "countries": [
+        "KR"
+      ],
+      "amount": "20",
+      "unit": "GB",
+      "days": 30,
+      "price": "15.24",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/kr_package?variant=64205409517917"
+    },
+    {
+      "name": "South Korea 50GB 30Days",
+      "countries": [
+        "KR"
+      ],
+      "amount": "50",
+      "unit": "GB",
+      "days": 30,
+      "price": "31.08",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/kr_package?variant=64205409550685"
+    },
+    {
+      "name": "Singapore 100MB 7Days",
+      "countries": [
+        "SG"
+      ],
+      "amount": "100",
+      "unit": "MB",
+      "days": 7,
+      "price": "1.02",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sg_package?variant=64205455655261"
+    },
+    {
+      "name": "Singapore 500MB 7Days",
+      "countries": [
+        "SG"
+      ],
+      "amount": "500",
+      "unit": "MB",
+      "days": 7,
+      "price": "1.2",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sg_package?variant=64205455688029"
+    },
+    {
+      "name": "Singapore 1GB 7Days",
+      "countries": [
+        "SG"
+      ],
+      "amount": "1",
+      "unit": "GB",
+      "days": 7,
+      "price": "1.48",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sg_package?variant=64205455720797"
+    },
+    {
+      "name": "Singapore 3GB 30Days",
+      "countries": [
+        "SG"
+      ],
+      "amount": "3",
+      "unit": "GB",
+      "days": 30,
+      "price": "3.25",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sg_package?variant=64205455753565"
+    },
+    {
+      "name": "Singapore 3GB 15Days",
+      "countries": [
+        "SG"
+      ],
+      "amount": "3",
+      "unit": "GB",
+      "days": 15,
+      "price": "3.1",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sg_package?variant=64205455786333"
+    },
+    {
+      "name": "Singapore 5GB 30Days",
+      "countries": [
+        "SG"
+      ],
+      "amount": "5",
+      "unit": "GB",
+      "days": 30,
+      "price": "4.82",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sg_package?variant=64205455819101"
+    },
+    {
+      "name": "Singapore 10GB 30Days",
+      "countries": [
+        "SG"
+      ],
+      "amount": "10",
+      "unit": "GB",
+      "days": 30,
+      "price": "8.94",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sg_package?variant=64205455851869"
+    },
+    {
+      "name": "Singapore 20GB 30Days",
+      "countries": [
+        "SG"
+      ],
+      "amount": "20",
+      "unit": "GB",
+      "days": 30,
+      "price": "15.24",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sg_package?variant=64205455884637"
+    },
+    {
+      "name": "Singapore 50GB 30Days",
+      "countries": [
+        "SG"
+      ],
+      "amount": "50",
+      "unit": "GB",
+      "days": 30,
+      "price": "31.08",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sg_package?variant=64205455917405"
+    },
+    {
+      "name": "Malaysia 100MB 7Days",
+      "countries": [
+        "MY"
+      ],
+      "amount": "100",
+      "unit": "MB",
+      "days": 7,
+      "price": "1.02",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/my_package?variant=64205434028381"
+    },
+    {
+      "name": "Malaysia 500MB 7Days",
+      "countries": [
+        "MY"
+      ],
+      "amount": "500",
+      "unit": "MB",
+      "days": 7,
+      "price": "1.2",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/my_package?variant=64205434061149"
+    },
+    {
+      "name": "Malaysia 1GB 7Days",
+      "countries": [
+        "MY"
+      ],
+      "amount": "1",
+      "unit": "GB",
+      "days": 7,
+      "price": "1.74",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/my_package?variant=64205434093917"
+    },
+    {
+      "name": "Malaysia 3GB 15Days",
+      "countries": [
+        "MY"
+      ],
+      "amount": "3",
+      "unit": "GB",
+      "days": 15,
+      "price": "3.54",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/my_package?variant=64205434126685"
+    },
+    {
+      "name": "Malaysia 3GB 30Days",
+      "countries": [
+        "MY"
+      ],
+      "amount": "3",
+      "unit": "GB",
+      "days": 30,
+      "price": "3.72",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/my_package?variant=64205434159453"
+    },
+    {
+      "name": "Malaysia 5GB 30Days",
+      "countries": [
+        "MY"
+      ],
+      "amount": "5",
+      "unit": "GB",
+      "days": 30,
+      "price": "5.34",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/my_package?variant=64205434192221"
+    },
+    {
+      "name": "Malaysia 10GB 30Days",
+      "countries": [
+        "MY"
+      ],
+      "amount": "10",
+      "unit": "GB",
+      "days": 30,
+      "price": "8.94",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/my_package?variant=64205434224989"
+    },
+    {
+      "name": "Malaysia 20GB 30Days",
+      "countries": [
+        "MY"
+      ],
+      "amount": "20",
+      "unit": "GB",
+      "days": 30,
+      "price": "15.24",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/my_package?variant=64205434257757"
+    },
+    {
+      "name": "Malaysia 50GB 180Days",
+      "countries": [
+        "MY"
+      ],
+      "amount": "50",
+      "unit": "GB",
+      "days": 180,
+      "price": "50.88",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/my_package?variant=64205434290525"
+    },
+    {
+      "name": "Malaysia 50GB 30Days",
+      "countries": [
+        "MY"
+      ],
+      "amount": "50",
+      "unit": "GB",
+      "days": 30,
+      "price": "31.08",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/my_package?variant=64205434323293"
+    },
+    {
+      "name": "Thailand 100MB 7Days",
+      "countries": [
+        "TH"
+      ],
+      "amount": "100",
+      "unit": "MB",
+      "days": 7,
+      "price": "1.02",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/th_package?variant=64205462667613"
+    },
+    {
+      "name": "Thailand 500MB 7Days",
+      "countries": [
+        "TH"
+      ],
+      "amount": "500",
+      "unit": "MB",
+      "days": 7,
+      "price": "1.2",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/th_package?variant=64205462700381"
+    },
+    {
+      "name": "Thailand 1GB 7Days",
+      "countries": [
+        "TH"
+      ],
+      "amount": "1",
+      "unit": "GB",
+      "days": 7,
+      "price": "1.74",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/th_package?variant=64205462733149"
+    },
+    {
+      "name": "Thailand 3GB 30Days",
+      "countries": [
+        "TH"
+      ],
+      "amount": "3",
+      "unit": "GB",
+      "days": 30,
+      "price": "3.72",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/th_package?variant=64205462765917"
+    },
+    {
+      "name": "Thailand 3GB 15Days",
+      "countries": [
+        "TH"
+      ],
+      "amount": "3",
+      "unit": "GB",
+      "days": 15,
+      "price": "3.54",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/th_package?variant=64205462798685"
+    },
+    {
+      "name": "Thailand 5GB 30Days",
+      "countries": [
+        "TH"
+      ],
+      "amount": "5",
+      "unit": "GB",
+      "days": 30,
+      "price": "5.34",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/th_package?variant=64205462831453"
+    },
+    {
+      "name": "Thailand 10GB 30Days",
+      "countries": [
+        "TH"
+      ],
+      "amount": "10",
+      "unit": "GB",
+      "days": 30,
+      "price": "8.94",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/th_package?variant=64205462864221"
+    },
+    {
+      "name": "Thailand 20GB 30Days",
+      "countries": [
+        "TH"
+      ],
+      "amount": "20",
+      "unit": "GB",
+      "days": 30,
+      "price": "15.24",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/th_package?variant=64205462896989"
+    },
+    {
+      "name": "Thailand 50GB 180Days",
+      "countries": [
+        "TH"
+      ],
+      "amount": "50",
+      "unit": "GB",
+      "days": 180,
+      "price": "58.08",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/th_package?variant=64205462929757"
+    },
+    {
+      "name": "Thailand 50GB 10Days",
+      "countries": [
+        "TH"
+      ],
+      "amount": "50",
+      "unit": "GB",
+      "days": 10,
+      "price": "14.87",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/th_package?variant=64205462962525"
+    },
+    {
+      "name": "Thailand 50GB 30Days",
+      "countries": [
+        "TH"
+      ],
+      "amount": "50",
+      "unit": "GB",
+      "days": 30,
+      "price": "55.56",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/th_package?variant=64205462995293"
+    },
+    {
+      "name": "Japan & South Korea 1GB 7Days",
+      "countries": [
+        "JP",
+        "KR"
+      ],
+      "amount": "1",
+      "unit": "GB",
+      "days": 7,
+      "price": "2.92",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/jpkr-2_package?variant=64205406568797"
+    },
+    {
+      "name": "Japan & South Korea 3GB 30Days",
+      "countries": [
+        "JP",
+        "KR"
+      ],
+      "amount": "3",
+      "unit": "GB",
+      "days": 30,
+      "price": "7.78",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/jpkr-2_package?variant=64205406601565"
+    },
+    {
+      "name": "Japan & South Korea 5GB 30Days",
+      "countries": [
+        "JP",
+        "KR"
+      ],
+      "amount": "5",
+      "unit": "GB",
+      "days": 30,
+      "price": "12.18",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/jpkr-2_package?variant=64205406634333"
+    },
+    {
+      "name": "Japan & South Korea 10GB 30Days",
+      "countries": [
+        "JP",
+        "KR"
+      ],
+      "amount": "10",
+      "unit": "GB",
+      "days": 30,
+      "price": "23.52",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/jpkr-2_package?variant=64205406667101"
+    },
+    {
+      "name": "Singapore & Malaysia & Thailand 1GB 7Days",
+      "countries": [
+        "SG",
+        "MY",
+        "TH"
+      ],
+      "amount": "1",
+      "unit": "GB",
+      "days": 7,
+      "price": "2.46",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sgmyth-3_package?variant=64205463224669"
+    },
+    {
+      "name": "Singapore & Malaysia & Thailand 3GB 30Days",
+      "countries": [
+        "SG",
+        "MY",
+        "TH"
+      ],
+      "amount": "3",
+      "unit": "GB",
+      "days": 30,
+      "price": "5.88",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sgmyth-3_package?variant=64205463257437"
+    },
+    {
+      "name": "Singapore & Malaysia & Thailand 3GB 15Days",
+      "countries": [
+        "SG",
+        "MY",
+        "TH"
+      ],
+      "amount": "3",
+      "unit": "GB",
+      "days": 15,
+      "price": "5.52",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sgmyth-3_package?variant=64205463290205"
+    },
+    {
+      "name": "Singapore & Malaysia & Thailand 5GB 30Days",
+      "countries": [
+        "SG",
+        "MY",
+        "TH"
+      ],
+      "amount": "5",
+      "unit": "GB",
+      "days": 30,
+      "price": "8.4",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sgmyth-3_package?variant=64205463322973"
+    },
+    {
+      "name": "Singapore & Malaysia & Thailand 10GB 30Days",
+      "countries": [
+        "SG",
+        "MY",
+        "TH"
+      ],
+      "amount": "10",
+      "unit": "GB",
+      "days": 30,
+      "price": "14.16",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sgmyth-3_package?variant=64205463355741"
+    },
+    {
+      "name": "Singapore & Malaysia & Thailand 20GB 30Days",
+      "countries": [
+        "SG",
+        "MY",
+        "TH"
+      ],
+      "amount": "20",
+      "unit": "GB",
+      "days": 30,
+      "price": "23.7",
+      "currency": "GBP",
+      "url": "https://esim.roamnope.travel/products/sgmyth-3_package?variant=64205463388509"
+    }
+  ]
+}
